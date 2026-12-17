@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`11c6610`](https://github.com/stdlib-js/stdlib/commit/11c661074371279cc345949f14fa25c1e84073ca) - **chore:** clean-up [(#17562)](https://github.com/stdlib-js/stdlib/pull/17562) _(by Philipp Burckhardt)_
 -   [`cffc33d`](https://github.com/stdlib-js/stdlib/commit/cffc33de47e9a59a721baa3b9fc32ec63d624e5d) - **test:** migrate `blas/base/scasum` to ULP-based assertions [(#16325)](https://github.com/stdlib-js/stdlib/pull/16325) _(by Philipp Burckhardt)_
 -   [`3208321`](https://github.com/stdlib-js/stdlib/commit/320832192c8d32b18d24c7342ba1cf03cc5affea) - **bench:** refactor to use dynamic memory allocation [(#14099)](https://github.com/stdlib-js/stdlib/pull/14099) _(by Philipp Burckhardt, Athan Reines)_
 -   [`ec68ca7`](https://github.com/stdlib-js/stdlib/commit/ec68ca7cc35210db29a028d561ec71968e2ff753) - **docs:** fix TSDoc errors in `blas` declarations [(#12529)](https://github.com/stdlib-js/stdlib/pull/12529) _(by Philipp Burckhardt, Athan Reines)_
